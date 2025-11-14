@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <title>Frontend Mentor | Expenses chart component</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="main">
+    <article class="chart">
+      <header class="chart__balance">
+        <div class="chart__title-wrapper">
+          <h3 class="chart__title">My balance</h3>
+          <h2 class="chart__price">$921.48</h2>
+        </div>
+        <img class="chart__logo" src="./images/logo.svg" alt="" />
+      </header>
+
+      <div class="chart__content">
+        <h1 class="chart__content-title">Spending - Last 7 days</h1>
+
+        <div id="info"></div>
+
+        <hr class="line" />
+        <div class="chart__wrapper-total">
+          <div class="chart__wrapper-spend">
+            <h4 class="chart__total-title">Total this month</h4>
+            <h5 class="chart__total">$478.33</h5>
+          </div>
+
+          <div class="chart__wrapper-increase">
+            <h4 class="chart__increase-title">+2.4%</h4>
+            <p class="chart__increase-subtitle">from last month</p>
+          </div>
+        </div>
+      </div>
+
+    </article>
+    <script src="script.js"></script>
+  </main>
+</body>
+
+</html>
