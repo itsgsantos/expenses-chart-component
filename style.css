@@ -144,6 +144,7 @@ body {
 .chart__spend {
   top: -36px;
   left: -14px;
+  z-index: 999;
   display: none;
   color: white;
   font-weight: 500;
